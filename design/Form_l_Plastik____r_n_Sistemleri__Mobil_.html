@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="tr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ürün Sistemleri — Formül Plastik Mobil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="290a79aae4188658===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-green': '#006837',
+        'light-primary': '#004D27',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#006837',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#545F73',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E0F8',
+        'light-on-secondary-container': '#111C2D',
+        'light-tertiary': '#703000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#944100',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF3',
+        'light-on-background': '#181D19',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D7DBD4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5EE',
+        'light-surface-container': '#EBEFE8',
+        'light-surface-container-high': '#E5E9E2',
+        'light-surface-container-highest': '#DFE4DD',
+        'light-on-surface': '#181D19',
+        'light-surface-variant': '#DAE5D9',
+        'light-on-surface-variant': '#3F4940',
+        'light-outline': '#6F7A70',
+        'light-outline-variant': '#BEC9BE',
+        'light-inverse-surface': '#181D19',
+        'light-inverse-on-surface': '#EEF2EB',
+        'light-inverse-primary': '#83D99C',
+        'dark-primary': '#83D99C',
+        'dark-on-primary': '#00391B',
+        'dark-primary-container': '#006837',
+        'dark-on-primary-container': '#8EE4A6',
+        'dark-secondary': '#BCC7DE',
+        'dark-on-secondary': '#263143',
+        'dark-secondary-container': '#3E495D',
+        'dark-on-secondary-container': '#AEB9D0',
+        'dark-tertiary': '#FFB68E',
+        'dark-on-tertiary': '#532200',
+        'dark-tertiary-container': '#944100',
+        'dark-on-tertiary-container': '#FFC5A7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101510',
+        'dark-on-background': '#DFE4DD',
+        'dark-surface': '#101510',
+        'dark-surface-dim': '#101510',
+        'dark-surface-bright': '#363A36',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D19',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#262B27',
+        'dark-surface-container-highest': '#313631',
+        'dark-on-surface': '#DFE4DD',
+        'dark-surface-variant': '#3F4940',
+        'dark-on-surface-variant': '#BEC9BE',
+        'dark-outline': '#899489',
+        'dark-outline-variant': '#3F4940',
+        'dark-inverse-surface': '#DFE4DD',
+        'dark-inverse-on-surface': '#181D19',
+        'dark-inverse-primary': '#0B6D3B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'hero-slide': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-50 bg-light-surface/95 backdrop-blur-md shadow-sm">
+      <div class="px-4 h-16 flex items-center justify-between gap-3">
+        <a href="../formul-home-mobile/FormulAnaSayfaMobile.html" class="flex items-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ7oY4TdgaJXknhdW6hkmw0Qp4WUiehBa19GbieYIM0G1XtVjIwoqwVRKldrWa_1_sCrFCwKur7ulUCaDiN9_I9-tKxiiyUcDXu1Edkz1VUhxYw_v_i6By96e326wDuUzVTaEDPokzvsceGIRtnAHNbTB9EtXcN_gODvlz4eJ6fwOKnOPg-yd9FQSS6Se_Nign_aXzYVtOc8Od17s29raeumvKVdW5tcoUqoVsdJySBfcNUw" alt="Formül Plastik Logosu" class="h-7 w-auto object-contain" data-stitch-original-src="a01c9e52a742862e===../../images/formul_logo.png">
+        </a>
+        <div class="flex items-center gap-2">
+          <a href="../formul-contact-mobile/FormulIletisimMobile.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-3.5 py-2 rounded-lg font-label text-label-sm">
+            Teklif Al
+          </a>
+          <button id="btn-mobile-menu" type="button" aria-label="Menüyü aç" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-light-surface-container-low text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <nav id="mobile-drawer" aria-label="Mobil Menü" class="hidden bg-light-surface-container-low px-4 py-4 flex-col gap-3">
+        <a href="#urun-katalog-m" class="font-label text-label-lg text-light-primary py-1">Ürün Sistemleri</a>
+        <a href="../formul-corporate-mobile/FormulKurumsalMobile.html" class="font-label text-label-lg text-light-on-surface py-1">Üretim &amp; İhracat</a>
+        <a href="../formul-corporate-mobile/FormulKurumsalMobile.html#kalite-m" class="font-label text-label-lg text-light-on-surface py-1">Kalite &amp; Belgeler</a>
+        <a href="../formul-contact-mobile/FormulIletisimMobile.html" class="font-label text-label-lg text-light-on-surface py-1">B2B Bayi Portalı</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Mobile Hero Header -->
+      <section class="px-4 py-10 bg-light-inverse-surface text-light-inverse-on-surface flex flex-col gap-3">
+        <span class="font-label text-label-sm text-light-inverse-primary uppercase tabular-nums">ÜRÜN KATALOĞU • 6 SİSTEM</span>
+        <h1 class="font-display text-display-lg-mobile text-light-on-primary text-balance">
+          Sıhhi, Akustik ve Isıtma Sistemleri
+        </h1>
+        <p class="font-body text-body-md text-light-inverse-on-surface text-pretty">
+          PP-R, Aqua Silent, PE-RT, PVC ve pirinç kollektör gruplarının çap ve basınç standartları.
+        </p>
+      </section>
+
+      <!-- Mobile Product Cards -->
+      <section id="urun-katalog-m" class="px-4 py-10 bg-light-surface flex flex-col gap-4">
+        <article class="bg-light-surface-container-low rounded-lg overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkf-1R45HVpCVRYv0qAqnzyj2EnGI0XTIbiQWZiloJ0pG6KtBAlSbsDOw4KlTEj_jW4pKEpvmkZfapR5pFjRnceCdUURdPc3jEZ5k5_Eml8hNAVS9l-Mm-_jca846J9-u6Ih37O9_-uOVBv5KUeUY4OhwmaqheHt1FYkLTS_J-YEbkh_5g0I29Qi7FAa9R0Dc2qn14N_4KPyoGVbdsuhT1AAOD8-irRf1xhMtHrXn_GIHWSw" alt="PP-R Boru ve Ek Parçalar" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="33c47818ff1ae149===../../images/product_ppr.jpg">
+          <div class="p-4 flex flex-col gap-2">
+            <span class="font-label text-label-sm text-light-primary tabular-nums">Ø 20 – 160 mm • PN10–PN25</span>
+            <h2 class="font-headline text-title-lg text-light-on-surface">PP-R Boru ve Ek Parçalar</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Cam elyaf takviyeli kompozit borular ve pirinç insertli bağlantı elemanları.</p>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-low rounded-lg overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBw37MxxEICZWkLYuNjd18cwgjKdVrMxsnrKPqhGs4e9IE5bGQng7u1utDYxQCxjZeNAfPetS1b4glAimtwdWP9HijJE6j3-1wR9AqPgFENhlFvRsWBTG7CVOnMxS1_288jCL0xhl8PGbCw2ws7dIOi14Q1-AGFcAyB_cV9YwyDWbjj8GR7isbgXttrgFCO7BuhscPMprXr_QA8-mg_52kct359gjMWAjCmEHiM3Dl6Nu8dRiIRFqpASoSN1A" alt="Aqua Silent Sessiz Boru" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="47ef427b62aafa9d===../../images/product_pvc_silent.jpg">
+          <div class="p-4 flex flex-col gap-2">
+            <span class="font-label text-label-sm text-light-primary tabular-nums">Ø 50 – 200 mm • 14 dB(A)</span>
+            <h2 class="font-headline text-title-lg text-light-on-surface">Aqua Silent &amp; PVC Atık Su</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">3 katmanlı mineral katkılı sessiz boru ve contalı PVC tahliye sistemleri.</p>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-low rounded-lg overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-7I-SIes-wMoSpJozginzKQuPAZWvPNaMWJ432HMpVJl94o3jqz1fl2I0hj4DcwUHr-WZf_GTvn9vjCs6ugT491Z6I9b5r9lHqGwANP0fQ3TCUql_HVXCyJJ4uHWsgcXqydWFRokvUWzm7LrFvO8W3hbaPaVesAXvTlRqfGhHa5IXYqRGWRklemeHOE07iN9o6VIAxctauMvZp1d4Xhx1GzdOTK80BFPDzcbR1QGo-FXtdZu6DYHJvsux" alt="PE-RT Isıtma ve Metal Kollektör" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="cca805c6ff0a23ec===../../images/product_pert_metal.jpg">
+          <div class="p-4 flex flex-col gap-2">
+            <span class="font-label text-label-sm text-light-tertiary tabular-nums">16×2 mm • MS58 PİRİNÇ</span>
+            <h2 class="font-headline text-title-lg text-light-on-surface">PE-RT Isıtma &amp; Kollektör</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">5 katmanlı EVOH bariyerli borular, debimetreli kollektörler ve kombi setleri.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Mobile Technical Spec Cards -->
+      <section class="px-4 py-10 bg-light-surface-container-low flex flex-col gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-light-primary uppercase">MÜHENDİSLİK VERİLERİ</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Çap &amp; Basınç Özeti</h2>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <div class="bg-light-surface rounded-lg shadow-sm p-4 flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">PP-R Kompozit</span>
+              <span class="font-label text-label-sm text-light-primary tabular-nums">PN20 / PN25</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">Ø 20–110 mm • Et: 3.4–18.3 mm • AENOR</p>
+          </div>
+          <div class="bg-light-surface rounded-lg shadow-sm p-4 flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">Aqua Silent</span>
+              <span class="font-label text-label-sm text-light-primary tabular-nums">14 dB(A)</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">Ø 50–200 mm • Et: 2.0–4.9 mm • EN 14366</p>
+          </div>
+          <div class="bg-light-surface rounded-lg shadow-sm p-4 flex flex-col gap-1">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-title-md text-light-on-surface">PE-RT EVOH</span>
+              <span class="font-label text-label-sm text-light-tertiary tabular-nums">6 Bar @ 70°C</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">16×2.0 mm • DIN 4726 • 100m / 240m</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer id="iletisim-m" class="px-4 py-8 bg-light-surface-container-low flex flex-col gap-4">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ7oY4TdgaJXknhdW6hkmw0Qp4WUiehBa19GbieYIM0G1XtVjIwoqwVRKldrWa_1_sCrFCwKur7ulUCaDiN9_I9-tKxiiyUcDXu1Edkz1VUhxYw_v_i6By96e326wDuUzVTaEDPokzvsceGIRtnAHNbTB9EtXcN_gODvlz4eJ6fwOKnOPg-yd9FQSS6Se_Nign_aXzYVtOc8Od17s29raeumvKVdW5tcoUqoVsdJySBfcNUw" alt="Formül Plastik Logosu" class="h-7 w-auto object-contain self-start" data-stitch-original-src="a01c9e52a742862e===../../images/formul_logo.png">
+      <p class="font-body text-body-md text-light-on-surface-variant">Veliköy OSB Sanayi Bulvarı No:19/4A, Çerkezköy / Tekirdağ</p>
+      <div class="flex flex-col gap-1">
+        <span class="font-label text-label-sm text-light-on-surface tabular-nums">+90 282 746 15 60</span>
+        <span class="font-label text-label-sm text-light-primary">satis@formul.com.tr</span>
+      </div>
+      <p class="font-label text-label-sm text-light-on-surface-variant pt-2">© 2026 Formül Plastik A.Ş.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const drawer = document.getElementById('mobile-drawer');
+      document.getElementById('btn-mobile-menu').addEventListener('click', () => {
+        drawer.classList.toggle('hidden');
+        drawer.classList.toggle('flex');
+      });
+    })();
+  </script>
+
+
+</body></html>

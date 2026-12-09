@@ -1,0 +1,6 @@
+{
+  "name": "Formül Plastik ve Metal Sanayi A.Ş.",
+  "description": "Tekirdağ Veliköy ve Çerkezköy OSB tesislerinde PP-R, Aqua Silent, PE-RT, PVC ve pirinç kollektör sistemleri üreten, 90+ ülkeye ihracat yapan entegre tesisat çözümleri platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #006837;
+  --color-light-primary: #004D27;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #006837;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #545F73;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D5E0F8;
+  --color-light-on-secondary-container: #111C2D;
+  --color-light-tertiary: #703000;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #944100;
+  --color-light-on-tertiary-container: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F6FBF3;
+  --color-light-on-background: #181D19;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #D7DBD4;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F1F5EE;
+  --color-light-surface-container: #EBEFE8;
+  --color-light-surface-container-high: #E5E9E2;
+  --color-light-surface-container-highest: #DFE4DD;
+  --color-light-on-surface: #181D19;
+  --color-light-surface-variant: #DAE5D9;
+  --color-light-on-surface-variant: #3F4940;
+  --color-light-outline: #6F7A70;
+  --color-light-outline-variant: #BEC9BE;
+  --color-light-inverse-surface: #181D19;
+  --color-light-inverse-on-surface: #EEF2EB;
+  --color-light-inverse-primary: #83D99C;
+
+  --color-dark-primary: #83D99C;
+  --color-dark-on-primary: #00391B;
+  --color-dark-primary-container: #006837;
+  --color-dark-on-primary-container: #8EE4A6;
+  --color-dark-surface-container-low: #181D19;
+  --color-dark-surface-container: #1C211C;
+  --color-dark-surface-container-high: #262B27;
+  --color-dark-on-surface: #DFE4DD;
+  --color-dark-on-surface-variant: #BEC9BE;
+
+  --font-sans: var(--font-barlow), sans-serif;
+  --font-display: var(--font-barlow), sans-serif;
+  --font-headline: var(--font-barlow), sans-serif;
+  --font-title: var(--font-barlow), sans-serif;
+  --font-body: var(--font-barlow), sans-serif;
+  --font-label: var(--font-barlow), sans-serif;
+  --font-mono: var(--font-barlow), monospace;
+
+  --text-display-lg: 3.5rem;
+  --text-display-lg--line-height: 3.875rem;
+  --text-display-lg--letter-spacing: -1.2px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.375rem;
+  --text-display-lg-mobile--letter-spacing: -0.6px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-display-md: 2.75rem;
+  --text-display-md--line-height: 3.125rem;
+  --text-display-md--letter-spacing: -0.8px;
+  --text-display-md--font-weight: 700;
+
+  --text-display-md-mobile: 1.75rem;
+  --text-display-md-mobile--line-height: 2.125rem;
+  --text-display-md-mobile--letter-spacing: -0.4px;
+  --text-display-md-mobile--font-weight: 700;
+
+  --text-headline-lg: 2.125rem;
+  --text-headline-lg--line-height: 2.625rem;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 1.5rem;
+  --text-headline-lg-mobile--line-height: 1.875rem;
+  --text-headline-lg-mobile--letter-spacing: -0.3px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 2rem;
+  --text-headline-md--letter-spacing: -0.2px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.75rem;
+  --text-title-lg--letter-spacing: -0.1px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1.0625rem;
+  --text-body-lg--line-height: 1.625rem;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.375rem;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.6px;
+  --text-label-sm--font-weight: 600;
+}
+
+@keyframes kenburns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+.slide-active-img {
+  animation: kenburns 8s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-active-img {
+    animation: none;
+  }
+}

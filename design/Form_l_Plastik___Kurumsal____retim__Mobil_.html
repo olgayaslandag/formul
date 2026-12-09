@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="tr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kurumsal &amp; Üretim — Formül Plastik Mobil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="290a79aae4188658===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-green': '#006837',
+        'light-primary': '#004D27',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#006837',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#545F73',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E0F8',
+        'light-on-secondary-container': '#111C2D',
+        'light-tertiary': '#703000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#944100',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF3',
+        'light-on-background': '#181D19',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D7DBD4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5EE',
+        'light-surface-container': '#EBEFE8',
+        'light-surface-container-high': '#E5E9E2',
+        'light-surface-container-highest': '#DFE4DD',
+        'light-on-surface': '#181D19',
+        'light-surface-variant': '#DAE5D9',
+        'light-on-surface-variant': '#3F4940',
+        'light-outline': '#6F7A70',
+        'light-outline-variant': '#BEC9BE',
+        'light-inverse-surface': '#181D19',
+        'light-inverse-on-surface': '#EEF2EB',
+        'light-inverse-primary': '#83D99C',
+        'dark-primary': '#83D99C',
+        'dark-on-primary': '#00391B',
+        'dark-primary-container': '#006837',
+        'dark-on-primary-container': '#8EE4A6',
+        'dark-secondary': '#BCC7DE',
+        'dark-on-secondary': '#263143',
+        'dark-secondary-container': '#3E495D',
+        'dark-on-secondary-container': '#AEB9D0',
+        'dark-tertiary': '#FFB68E',
+        'dark-on-tertiary': '#532200',
+        'dark-tertiary-container': '#944100',
+        'dark-on-tertiary-container': '#FFC5A7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101510',
+        'dark-on-background': '#DFE4DD',
+        'dark-surface': '#101510',
+        'dark-surface-dim': '#101510',
+        'dark-surface-bright': '#363A36',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D19',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#262B27',
+        'dark-surface-container-highest': '#313631',
+        'dark-on-surface': '#DFE4DD',
+        'dark-surface-variant': '#3F4940',
+        'dark-on-surface-variant': '#BEC9BE',
+        'dark-outline': '#899489',
+        'dark-outline-variant': '#3F4940',
+        'dark-inverse-surface': '#DFE4DD',
+        'dark-inverse-on-surface': '#181D19',
+        'dark-inverse-primary': '#0B6D3B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'hero-slide': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-slide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-50 bg-light-surface/95 backdrop-blur-md shadow-sm">
+      <div class="px-4 h-16 flex items-center justify-between gap-3">
+        <a href="../formul-home-mobile/FormulAnaSayfaMobile.html" class="flex items-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ7oY4TdgaJXknhdW6hkmw0Qp4WUiehBa19GbieYIM0G1XtVjIwoqwVRKldrWa_1_sCrFCwKur7ulUCaDiN9_I9-tKxiiyUcDXu1Edkz1VUhxYw_v_i6By96e326wDuUzVTaEDPokzvsceGIRtnAHNbTB9EtXcN_gODvlz4eJ6fwOKnOPg-yd9FQSS6Se_Nign_aXzYVtOc8Od17s29raeumvKVdW5tcoUqoVsdJySBfcNUw" alt="Formül Plastik Logosu" class="h-7 w-auto object-contain" data-stitch-original-src="a01c9e52a742862e===../../images/formul_logo.png">
+        </a>
+        <div class="flex items-center gap-2">
+          <a href="../formul-contact-mobile/FormulIletisimMobile.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-3.5 py-2 rounded-lg font-label text-label-sm">
+            Teklif Al
+          </a>
+          <button id="btn-mobile-menu" type="button" aria-label="Menüyü aç" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-light-surface-container-low text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <nav id="mobile-drawer" aria-label="Mobil Menü" class="hidden bg-light-surface-container-low px-4 py-4 flex-col gap-3">
+        <a href="../formul-products-mobile/FormulUrunSistemleriMobile.html" class="font-label text-label-lg text-light-on-surface py-1">Ürün Sistemleri</a>
+        <a href="#tesisler-m" class="font-label text-label-lg text-light-primary py-1">Üretim &amp; İhracat</a>
+        <a href="#kalite-m" class="font-label text-label-lg text-light-on-surface py-1">Kalite &amp; Belgeler</a>
+        <a href="../formul-contact-mobile/FormulIletisimMobile.html" class="font-label text-label-lg text-light-on-surface py-1">B2B Bayi Portalı</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Mobile Corporate Hero -->
+      <section class="px-4 py-10 bg-light-inverse-surface text-light-inverse-on-surface flex flex-col gap-4">
+        <span class="font-label text-label-sm text-light-inverse-primary uppercase tabular-nums">1992&#39;DEN BUGÜNE • ENTEGRE SANAYİ</span>
+        <h1 class="font-display text-display-lg-mobile text-light-on-primary text-balance">
+          Kalıp Atölyesinden Küresel İhracat Liderliğine
+        </h1>
+        <p class="font-body text-body-md text-light-inverse-on-surface text-pretty">
+          Tekirdağ Veliköy ve Çerkezköy OSB&#39;deki 3 entegre fabrikamızdan 90+ ülkeye ihracat yapıyoruz.
+        </p>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3DrLmwBzzo2gvICo36a93dGln0HosV6rie5yVXpqU9BgJdpWt4eyX71RJCXsat4bHP1CgG1lAiT5LGRiPkB6gAthI3PyRJ7ipU_QA0cpWBJTQw1MHPsXxyMjOL2lSeNKeR9Ke21uHaXguL99-5IOJnJ3gzNSKK7CGipqNc8CROZXuwxWRthnE9WzbIAS_LF4cxhWqHF1Kcs_80snZibtYC19OI0rouQsjUq2fUH8LU732Ku_qGDBP" alt="Formül Plastik Fabrika Kampüsü" class="w-full aspect-[16/10] object-cover rounded-lg" data-stitch-original-src="d597cbbc43612088===../../images/factory_campus.jpg">
+      </section>
+
+      <!-- Mobile 3 Factories -->
+      <section id="tesisler-m" class="px-4 py-10 bg-light-surface flex flex-col gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-light-primary uppercase">ÜRETİM KAMPÜSLERİ</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">3 Entegre Fabrika</h2>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <article class="bg-light-surface-container-low rounded-lg p-4 flex flex-col gap-1.5">
+            <h3 class="font-headline text-title-md text-light-on-surface">Plastik &amp; PP-R Fabrikası</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">PP-R borular, PE-RT sistemleri ve kendi çok gözlü enjeksiyon kalıphanemiz.</p>
+            <p class="font-label text-label-sm text-light-primary">Veliköy OSB Sanayi Bulvarı No:19/4A</p>
+          </article>
+          <article class="bg-light-surface-container-low rounded-lg p-4 flex flex-col gap-1.5">
+            <h3 class="font-headline text-title-md text-light-on-surface">PVC &amp; Akustik Boru Fabrikası</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">Aqua Silent sessiz atık su ve TS EN 1329 PVC tahliye hatları.</p>
+            <p class="font-label text-label-sm text-light-primary">Veliköy OSB Sanayi Bulvarı 2. Cad. No:19/1</p>
+          </article>
+          <article class="bg-light-surface-container-low rounded-lg p-4 flex flex-col gap-1.5">
+            <h3 class="font-headline text-title-md text-light-on-surface">Entegre Metal İşleme Fabrikası</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">MS58 pirinç insertler, küresel vanalar ve debimetreli kollektörler.</p>
+            <p class="font-label text-label-sm text-light-tertiary">Gazi Osmanpaşa OSB 1. Cad. No:135</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile Certifications -->
+      <section id="kalite-m" class="px-4 py-10 bg-light-surface-container-low flex flex-col gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-label text-label-sm text-light-primary uppercase">AKREDİTASYON</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Kalite &amp; Yetki Belgeleri</h2>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div class="bg-light-surface rounded-lg shadow-sm p-3.5 flex flex-col gap-0.5">
+            <span class="font-headline text-title-md text-light-on-surface">TSE &amp; AENOR</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Avrupa Ürün Onayı</span>
+          </div>
+          <div class="bg-light-surface rounded-lg shadow-sm p-3.5 flex flex-col gap-0.5">
+            <span class="font-headline text-title-md text-light-on-surface">DVGW &amp; CSTB</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Hijyen &amp; Akustik</span>
+          </div>
+          <div class="bg-light-surface rounded-lg shadow-sm p-3.5 flex flex-col gap-0.5">
+            <span class="font-headline text-title-md text-light-on-surface">ISO 9001 &amp; 27001</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Kalite &amp; Güvenlik</span>
+          </div>
+          <div class="bg-light-surface rounded-lg shadow-sm p-3.5 flex flex-col gap-0.5">
+            <span class="font-headline text-title-md text-light-on-surface">AEO &amp; GOST</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Yetkili Yükümlü</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer id="iletisim-m" class="px-4 py-8 bg-light-surface-container-low flex flex-col gap-4">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ7oY4TdgaJXknhdW6hkmw0Qp4WUiehBa19GbieYIM0G1XtVjIwoqwVRKldrWa_1_sCrFCwKur7ulUCaDiN9_I9-tKxiiyUcDXu1Edkz1VUhxYw_v_i6By96e326wDuUzVTaEDPokzvsceGIRtnAHNbTB9EtXcN_gODvlz4eJ6fwOKnOPg-yd9FQSS6Se_Nign_aXzYVtOc8Od17s29raeumvKVdW5tcoUqoVsdJySBfcNUw" alt="Formül Plastik Logosu" class="h-7 w-auto object-contain self-start" data-stitch-original-src="a01c9e52a742862e===../../images/formul_logo.png">
+      <p class="font-body text-body-md text-light-on-surface-variant">Veliköy OSB Sanayi Bulvarı No:19/4A, Çerkezköy / Tekirdağ</p>
+      <div class="flex flex-col gap-1">
+        <span class="font-label text-label-sm text-light-on-surface tabular-nums">+90 282 746 15 60</span>
+        <span class="font-label text-label-sm text-light-primary">satis@formul.com.tr</span>
+      </div>
+      <p class="font-label text-label-sm text-light-on-surface-variant pt-2">© 2026 Formül Plastik A.Ş.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const drawer = document.getElementById('mobile-drawer');
+      document.getElementById('btn-mobile-menu').addEventListener('click', () => {
+        drawer.classList.toggle('hidden');
+        drawer.classList.toggle('flex');
+      });
+    })();
+  </script>
+
+
+</body></html>
