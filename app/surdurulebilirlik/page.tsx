@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
+import Image, { type StaticImageData } from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import B2BCtaBand from '@/components/B2BCtaBand';
-import { FACTORY_CAMPUS_IMAGE } from '@/lib/formul-data';
+import { FACTORY_CAMPUS_IMAGE, HERO_SLIDES, PRODUCT_SYSTEMS } from '@/lib/formul-data';
 
 export const metadata: Metadata = {
   title: 'Sürdürülebilirlik ve Çevre Politikası — Formül Plastik A.Ş.',
@@ -13,7 +13,17 @@ export const metadata: Metadata = {
     'Veliköy ve Çerkezköy OSB tesislerimizde çatı GES temiz enerji, kapalı devre soğutma suyu, %100 geri dönüştürülebilir polimerler ve kurşunsuz üretim yaklaşımımız.',
 };
 
-const SUSTAINABILITY_PILLARS = [
+interface SustainabilityPillar {
+  number: string;
+  tag: string;
+  title: string;
+  description: string;
+  metric: string;
+  image: StaticImageData;
+  imageAlt: string;
+}
+
+const SUSTAINABILITY_PILLARS: SustainabilityPillar[] = [
   {
     number: '01',
     tag: 'TEMİZ ENERJİ',
@@ -21,6 +31,8 @@ const SUSTAINABILITY_PILLARS = [
     description:
       'Veliköy ve Çerkezköy OSB üretim kampüslerimizde çatı üstü güneş enerjisi santrali (GES) yatırımları ve yeni nesil servo enjeksiyon makineleri ile birim üretim başına elektrik tüketimini ve karbon ayak izini azaltıyoruz.',
     metric: 'Yenilenebilir Elektrik Entegrasyonu',
+    image: FACTORY_CAMPUS_IMAGE,
+    imageAlt: 'Formül Plastik Çatı GES ve Yenilenebilir Enerji Entegre Tesisleri',
   },
   {
     number: '02',
@@ -29,6 +41,8 @@ const SUSTAINABILITY_PILLARS = [
     description:
       'Boru ekstrüzyon hatlarımızdaki soğutma havuzları %100 kapalı devre devridaim ve ısı geri kazanım üniteleriyle çalışır; proses suyunu sürekli arıtarak şebeke suyu israfını önleriz.',
     metric: '%100 Kapalı Devre Devridaim',
+    image: HERO_SLIDES[1].image,
+    imageAlt: 'Formül PP-R ve Aqua Silent Kapalı Devre Su Soğutma Altyapısı',
   },
   {
     number: '03',
@@ -37,6 +51,8 @@ const SUSTAINABILITY_PILLARS = [
     description:
       'PP-R, PE-RT ve PVC hatlarımızda oluşan üretim kenar firelerini tesis içi kırma ve granül hatlarımızda yeniden değerlendirerek sıfır plastik atık ilkesiyle ham madde verimliliği sağlıyoruz.',
     metric: 'Sıfır Atık Üretim Disiplini',
+    image: PRODUCT_SYSTEMS[0].image || FACTORY_CAMPUS_IMAGE,
+    imageAlt: 'Formül Polimer Geri Dönüşüm ve Sıfır Atık Prosesleri',
   },
   {
     number: '04',
@@ -45,6 +61,8 @@ const SUSTAINABILITY_PILLARS = [
     description:
       'İçme ve kullanma suyu sistemlerimizde kurşun ve ağır metal içermeyen, gıdaya uygun stabilizatörler kullanıyoruz. Ürünlerimiz DVGW ve TSE hijyen normlarını eksiksiz karşılar.',
     metric: '50+ Yıl Korozyonsuz Ömür',
+    image: PRODUCT_SYSTEMS[2].image || FACTORY_CAMPUS_IMAGE,
+    imageAlt: 'Formül Kurşunsuz Sağlıklı İçme Suyu ve Tesisat Sistemleri',
   },
 ];
 
@@ -106,7 +124,7 @@ export default function SustainabilityPage() {
           </div>
         </section>
 
-        {/* 4 Sustainability Pillars (Editorial Numbered Blocks, No Boxes/Icons) */}
+        {/* 4 Sustainability Pillars with Visual Photos */}
         <section className="py-14 lg:py-20 bg-light-surface">
           <div className="max-w-[1360px] mx-auto px-4 lg:px-6 flex flex-col gap-12">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -124,33 +142,47 @@ export default function SustainabilityPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
               {SUSTAINABILITY_PILLARS.map((pillar) => (
                 <article
                   key={pillar.title}
-                  className="border-t border-light-outline-variant/50 pt-6 flex flex-col justify-between gap-4"
+                  className="bg-light-surface-container-low rounded-lg overflow-hidden flex flex-col justify-between border border-light-outline-variant/30"
                 >
-                  <div className="flex flex-col gap-2.5">
-                    <span className="font-label text-label-sm text-light-primary uppercase tabular-nums">
-                      {pillar.number} · {pillar.tag}
-                    </span>
-                    <h3 className="font-headline text-title-lg text-light-on-surface">
-                      {pillar.title}
-                    </h3>
-                    <p className="font-body text-body-md text-light-on-surface-variant">
-                      {pillar.description}
-                    </p>
+                  <div className="relative aspect-[16/9] w-full overflow-hidden bg-light-surface-container">
+                    <Image
+                      src={pillar.image}
+                      alt={pillar.imageAlt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      referrerPolicy="no-referrer"
+                      className="object-cover"
+                    />
                   </div>
-                  <p className="font-label text-label-sm text-light-on-surface tabular-nums">
-                    {pillar.metric}
-                  </p>
+                  <div className="p-6 lg:p-8 flex flex-col gap-4">
+                    <div className="flex flex-col gap-2">
+                      <span className="font-label text-label-sm text-light-primary uppercase tabular-nums">
+                        {pillar.number} · {pillar.tag}
+                      </span>
+                      <h3 className="font-headline text-title-lg text-light-on-surface">
+                        {pillar.title}
+                      </h3>
+                      <p className="font-body text-body-md text-light-on-surface-variant">
+                        {pillar.description}
+                      </p>
+                    </div>
+                    <div className="pt-3 border-t border-light-outline-variant/30">
+                      <span className="font-label text-label-sm text-light-on-surface tabular-nums">
+                        {pillar.metric}
+                      </span>
+                    </div>
+                  </div>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        {/* Impact KPIs (Hairline Row, No Boxes/Icons) */}
+        {/* Impact KPIs */}
         <section className="py-14 lg:py-20 bg-light-surface-container-low">
           <div className="max-w-[1360px] mx-auto px-4 lg:px-6 flex flex-col gap-10">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">

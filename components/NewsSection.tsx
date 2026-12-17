@@ -15,29 +15,14 @@ function NewsArticleImage({
   sizes: string;
   className?: string;
 }) {
-  const [remoteFailed, setRemoteFailed] = useState(false);
-
-  if (remoteFailed) {
-    return (
-      <Image
-        src={article.image}
-        alt={article.imageAlt}
-        fill
-        sizes={sizes}
-        referrerPolicy="no-referrer"
-        className={className}
-      />
-    );
-  }
-
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={article.remoteImageUrl}
+    <Image
+      src={article.image}
       alt={article.imageAlt}
+      fill
+      sizes={sizes}
       referrerPolicy="no-referrer"
-      onError={() => setRemoteFailed(true)}
-      className={`absolute inset-0 w-full h-full ${className ?? 'object-cover'}`}
+      className={className}
     />
   );
 }
